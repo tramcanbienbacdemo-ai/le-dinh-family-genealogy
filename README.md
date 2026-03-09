@@ -1,0 +1,1 @@
+# Le Dinh Family Genealogy\n\nThis project is a family genealogy application built with ASP.NET Core for the backend and React with TypeScript for the frontend.
